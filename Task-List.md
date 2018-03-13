@@ -13,6 +13,6 @@
 
 
 ### Firebase (börja här)
-- [] Skapa ett konto på firebase.google. Koppla detta konto till ditt nuvarande projekt (PetShare). Gå efter din YT-tutorial här. 
+- [ ] Skapa ett konto på firebase.google. Koppla detta konto till ditt nuvarande projekt (PetShare). Gå efter din YT-tutorial här. 
 - [ ] Gå igenom YT-tutorial för syntax/hantering av Firebase.
 - [ ] Implementera Firebase i din app.
