@@ -12,8 +12,7 @@ Målet för denna app är som nämnt att skapa ett “socialt forum” där husd
 
 ### Organisation
 
-Organisationen för detta projekt är väldigt simpelt eftersom det är jag ensam som kommer att försöka bygga appen. Mina huvudsakliga faser jag kommer att gå igenom är:
-(Research) → (Kodning) → (Prototyptestning) → “Endless repeat” tills klar. 
+Organisationen för detta projekt är väldigt simpelt eftersom det är jag ensam som kommer att försöka bygga appen. Mina huvudsakliga faser jag kommer att gå igenom är (Research) → (Kodning) → (Prototyptestning) → “Endless repeat” tills klar. 
 
 ### Avgränsning
 
