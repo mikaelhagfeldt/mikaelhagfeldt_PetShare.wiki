@@ -1,4 +1,4 @@
-## Vad är PetShare
+### Vad är PetShare
 
 PetShare App är en mobilanpassad app för husdjursägare som vill lägga upp bilder och nyheter kring sina husdjur. Appen lämpar sig i princip för alla åldrar, och som har ett gemensamt intresse av djur och natur. 
 
