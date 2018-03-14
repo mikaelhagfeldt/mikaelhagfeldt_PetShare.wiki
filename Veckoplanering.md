@@ -15,4 +15,34 @@
 ### Vecka 11 : Firebase Hantering
 - [ ] Skapa ett konto på firebase.google. Koppla detta konto till ditt nuvarande projekt (PetShare). Gå efter din YT-tutorial här. 
 - [ ] Gå igenom YT-tutorial för syntax/hantering av Firebase.
-- [ ] Implementera Firebase i din app.
+- [ ] Implementera Firebase i en separat app (för träning). 
+
+
+***
+
+
+### Vecka 12 : 
+
+
+***
+
+
+### Vecka 13 : 
+
+
+***
+
+
+### Vecka 14: 
+
+
+***
+
+
+### Vecka 15:
+
+
+***
+
+
+### Vecka 16:
