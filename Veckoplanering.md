@@ -12,7 +12,7 @@
 ***
 
 
-### Vecka 11 : Firebase Hantering
+### Vecka 11 : Firebase Hantering (*success*)
 - [x] Wireframe/Mockup hur min app kommer fungera/se ut.
 - [x] Skapa ett konto på firebase.google. Koppla detta konto till ditt nuvarande projekt (PetShare). Gå efter din YT-tutorial här. 
 - [x] Gå igenom YT-tutorial för syntax/hantering av Firebase.
