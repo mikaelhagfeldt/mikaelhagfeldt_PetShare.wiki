@@ -1,1 +1,1 @@
-![Wireframe](mikaelhagfeldt_PetShare/Bilder/Wireframe/pic01.png)
+![Wireframe](https://github.com/mikaelhagfeldt/mikaelhagfeldt_PetShare/blob/master/Bilder/Wireframe/pic01.png)
