@@ -1,3 +1,3 @@
-Welcome to the mikaelhagfeldt_PetShare wiki!
+Välkommen till mikaelhagfeldt_PetShare Projektplan.
 
-Navigera gärna i min Wiki till höger om detta dokument. 
+Navigera gärna i sidorna till höger om detta dokument.
