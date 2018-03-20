@@ -13,10 +13,10 @@
 
 
 ### Vecka 11 : Firebase Hantering
-- [ ] Wireframe/Mockup hur min app kommer fungera/se ut.
-- [X] Skapa ett konto på firebase.google. Koppla detta konto till ditt nuvarande projekt (PetShare). Gå efter din YT-tutorial här. 
-- [ ] Gå igenom YT-tutorial för syntax/hantering av Firebase.
-- [ ] Implementera Firebase i en separat app (för träning). 
+- [x] Wireframe/Mockup hur min app kommer fungera/se ut.
+- [x] Skapa ett konto på firebase.google. Koppla detta konto till ditt nuvarande projekt (PetShare). Gå efter din YT-tutorial här. 
+- [x] Gå igenom YT-tutorial för syntax/hantering av Firebase.
+- [x] Implementera Firebase i en separat app (för träning). 
 
 
 ***
@@ -24,6 +24,9 @@
 
 ### Vecka 12 : 
 
+- [ ] Fortsätt gå igenom YT-tutorials för Firebase-hantering. (Försök hinna med hela nästa del denna vecka).
+- [ ] Försök skapa en egen app som använder sig av Firebase, främst för "Create New Account" funktioner.
+- [ ] Få förståelse för hur du kan därefter implementera denna funktionalitet i din egen app, tillsammans med "widgets" och "views". 
 
 ***
 
