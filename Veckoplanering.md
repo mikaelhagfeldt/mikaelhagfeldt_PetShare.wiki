@@ -22,7 +22,7 @@
 ***
 
 
-### Vecka 12 : 
+### Vecka 12 : Mer av Firebase
 
 - [ ] Fortsätt gå igenom YT-tutorials för Firebase-hantering. (Försök hinna med hela nästa del denna vecka).
 - [ ] Försök skapa en egen app som använder sig av Firebase, främst för "Create New Account" funktioner.
