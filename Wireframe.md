@@ -1,1 +1,1 @@
-![Katten](https://github.com/mikaelhagfeldt/mikaelhagfeldt_PetShare/blob/master/Bilder/cat.jpg)
+![Katten](mikaelhagfeldt_PetShare/Bilder/Wireframe/pic01.png)
