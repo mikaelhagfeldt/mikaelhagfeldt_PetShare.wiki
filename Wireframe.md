@@ -1,1 +1,1 @@
-![Katten](mikaelhagfeldt_PetShare/Bilder/Wireframe/pic01.png)
+![Wireframe](mikaelhagfeldt_PetShare/Bilder/Wireframe/pic01.png)
