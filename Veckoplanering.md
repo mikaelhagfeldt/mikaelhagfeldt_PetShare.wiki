@@ -1,6 +1,6 @@
 ### Övergripande
-- [ ] Lär dig hantera Firebase.
-- [ ] Lär dig implementera Firebase i din app.
+- [x] Lär dig hantera Firebase.
+- [x] Lär dig implementera Firebase i din app.
 - [x] Kom underfund med vilka klasser som potentiellt kan bli nödvändiga.
 - [x] Kom underfund med hur en rimlig kategorisering av klasserna kan se ut (mapp-system).
 - [x] Kom upp med en rimlig start-design. Enkel och smidig (undvik scope creep till varje pris).
@@ -22,11 +22,20 @@
 ***
 
 
-### Vecka 12 : Mer av Firebase
+### Vecka 12 : Mer av Firebase (*success*)
 
-- [ ] Fortsätt gå igenom YT-tutorials för Firebase-hantering. (Försök hinna med hela nästa del denna vecka).
-- [ ] Försök skapa en egen app som använder sig av Firebase, främst för "Create New Account" funktioner.
-- [ ] Få förståelse för hur du kan därefter implementera denna funktionalitet i din egen app, tillsammans med "widgets" och "views". 
+- [x] Fortsätt gå igenom YT-tutorials för Firebase-hantering. (Försök hinna med hela nästa del denna vecka).
+- [x] Försök skapa en egen app som använder sig av Firebase, främst för "Create New Account" funktioner.
+- [x] Få förståelse för hur du kan därefter implementera denna funktionalitet i din egen app, tillsammans med "widgets" och "views". 
+
+Kommentarer:
+Det har varit en intensiv vecka med att försöka förstå Firebase. Kopplingen mellan ens applikation och Firebase var något enklare än att lägga till funktioner såsom att kunna logga in, logga ut etc. Uppenbarligen så är det främst tre viktiga instanser som samarbetar med varandra:
+- FirebaseAuth
+- - Ansvarar för själva autentiseringen, där viktiga metoder ingår såsom "signInWithEmailAndPassword" samt "signOut". 
+- FirebaseAuth.StateListener
+- - Implementerar ett viktigt interface som hjälper programmeraren att förstå om en användare är inloggad eller inte. Det är även här man hämtar användardata med hjälp av getCurrentUser() metoden. 
+- FirebaseUser
+- - Själva användaren av Firebase, dvs den som loggar in/loggar ut. 
 
 ***
 
