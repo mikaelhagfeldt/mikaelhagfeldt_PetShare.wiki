@@ -29,19 +29,25 @@
 - [x] Få förståelse för hur du kan därefter implementera denna funktionalitet i din egen app, tillsammans med "widgets" och "views". 
 
 Kommentarer:
-Det har varit en intensiv vecka med att försöka förstå Firebase. Kopplingen mellan ens applikation och Firebase var något enklare än att lägga till funktioner såsom att kunna logga in, logga ut etc. Uppenbarligen så är det främst tre viktiga instanser som samarbetar med varandra:
+Det har varit en intensiv vecka med att försöka förstå Firebase. Kopplingen mellan ens applikation och Firebase var något enklare än att faktiskt lägga till funktioner såsom att logga in, logga ut etc. Uppenbarligen så är det främst tre viktiga instanser som samarbetar med varandra:
 - FirebaseAuth
-  - Ansvarar för själva autentiseringen, där viktiga metoder ingår såsom "signInWithEmailAndPassword" samt "signOut". 
+  - Ansvarar för själva autentiseringen, där viktiga metoder ingår såsom signInWithEmailAndPassword() samt signOut(). 
 - FirebaseAuth.StateListener
   - Implementerar ett viktigt interface som hjälper programmeraren att förstå om en användare är inloggad eller inte. Det är även här man hämtar användardata med hjälp av getCurrentUser() metoden. 
 - FirebaseUser
   - Själva användaren av Firebase, dvs den som loggar in/loggar ut. 
+Jag känner mig mera hemma i språket just nu och kommer att påbörja min riktigt app denna vecka. 
 
 ***
 
 
-### Vecka 13 : 
+### Vecka 13 : Påbörjar PetShare appen
 
+- [] Påbörja PetShare appen med Firebase implementerat. 
+- [] Försöka komma upp med en rimlig start-design för inloggningsskärmen.
+- [] Användaren kan logga in på min app.
+- [] Användaren kan logga ut från min app.
+- [] Försöka komma upp med en rimlig start-design för "nyhetsflödet".
 
 ***
 
