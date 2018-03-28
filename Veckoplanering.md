@@ -29,6 +29,7 @@
 - [x] Få förståelse för hur du kan därefter implementera denna funktionalitet i din egen app, tillsammans med "widgets" och "views". 
 
 Kommentarer:
+
 Det har varit en intensiv vecka med att försöka förstå Firebase. Kopplingen mellan ens applikation och Firebase var något enklare än att faktiskt lägga till funktioner såsom att logga in, logga ut etc. Uppenbarligen så är det främst tre viktiga instanser som samarbetar med varandra:
 - FirebaseAuth
   - Ansvarar för själva autentiseringen, där viktiga metoder ingår såsom signInWithEmailAndPassword() samt signOut(). 
