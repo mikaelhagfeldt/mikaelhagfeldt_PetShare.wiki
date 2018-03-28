@@ -36,6 +36,7 @@ Det har varit en intensiv vecka med att försöka förstå Firebase. Kopplingen 
   - Implementerar ett viktigt interface som hjälper programmeraren att förstå om en användare är inloggad eller inte. Det är även här man hämtar användardata med hjälp av getCurrentUser() metoden. 
 - FirebaseUser
   - Själva användaren av Firebase, dvs den som loggar in/loggar ut. 
+
 Jag känner mig mera hemma i språket just nu och kommer att påbörja min riktigt app denna vecka. 
 
 ***
