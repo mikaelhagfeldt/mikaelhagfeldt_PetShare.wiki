@@ -38,7 +38,7 @@ Det har varit en intensiv vecka med att försöka förstå Firebase. Kopplingen 
 - FirebaseUser
   - Själva användaren av Firebase, dvs den som loggar in/loggar ut. 
 
-Jag känner mig mera hemma i språket just nu och kommer att påbörja min riktigt app denna vecka. 
+Jag känner mig mera hemma i språket nu och kommer att påbörja min riktiga app denna vecka. 
 
 ***
 
