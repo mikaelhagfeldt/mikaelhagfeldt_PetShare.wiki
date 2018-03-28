@@ -43,11 +43,11 @@ Jag känner mig mera hemma i språket just nu och kommer att påbörja min rikti
 
 ### Vecka 13 : Påbörjar PetShare appen
 
-- [] Påbörja PetShare appen med Firebase implementerat. 
-- [] Försöka komma upp med en rimlig start-design för inloggningsskärmen.
-- [] Användaren kan logga in på min app.
-- [] Användaren kan logga ut från min app.
-- [] Försöka komma upp med en rimlig start-design för "nyhetsflödet".
+- [ ] Påbörja PetShare appen med Firebase implementerat. 
+- [ ] Försöka komma upp med en rimlig start-design för inloggningsskärmen.
+- [ ] Användaren kan logga in på min app.
+- [ ] Användaren kan logga ut från min app.
+- [ ] Försöka komma upp med en rimlig start-design för "nyhetsflödet".
 
 ***
 
