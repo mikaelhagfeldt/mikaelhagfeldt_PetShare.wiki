@@ -33,9 +33,9 @@ Det har varit en intensiv vecka med att försöka förstå Firebase. Kopplingen 
 - FirebaseAuth
   - Ansvarar för själva autentiseringen, där viktiga metoder ingår såsom "signInWithEmailAndPassword" samt "signOut". 
 - FirebaseAuth.StateListener
- - Implementerar ett viktigt interface som hjälper programmeraren att förstå om en användare är inloggad eller inte. Det är även här man hämtar användardata med hjälp av getCurrentUser() metoden. 
+  - Implementerar ett viktigt interface som hjälper programmeraren att förstå om en användare är inloggad eller inte. Det är även här man hämtar användardata med hjälp av getCurrentUser() metoden. 
 - FirebaseUser
- - Själva användaren av Firebase, dvs den som loggar in/loggar ut. 
+  - Själva användaren av Firebase, dvs den som loggar in/loggar ut. 
 
 ***
 
