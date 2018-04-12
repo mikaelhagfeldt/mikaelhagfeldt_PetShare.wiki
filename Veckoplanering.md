@@ -43,27 +43,32 @@ Jag känner mig mera hemma i språket nu och kommer att påbörja min riktiga ap
 ***
 
 
-### Vecka 13 : Påbörjar PetShare appen
+### Vecka 13 : Påbörjar PetShare appen (*success*)
 
-- [ ] Påbörja PetShare appen med Firebase implementerat. 
-- [ ] Försöka komma upp med en rimlig start-design för inloggningsskärmen.
-- [ ] Användaren kan logga in på min app.
-- [ ] Användaren kan logga ut från min app.
-- [ ] Försöka komma upp med en rimlig start-design för "nyhetsflödet".
-
-***
-
-
-### Vecka 14 : 
-
+- [x] Påbörja PetShare appen med Firebase implementerat. 
+- [x] Försöka komma upp med en rimlig start-design för inloggningsskärmen.
+- [x] Användaren kan logga in på min app.
+- [x] Användaren kan logga ut från min app.
+- [x] Försöka komma upp med en rimlig start-design för "nyhetsflödet".
 
 ***
 
 
-### Vecka 15 :
+### Vecka 14 -15 : En första prototyp
 
+- [ ] Komma upp med en första prototyp redo för testning av vänner och bekanta.
+- [ ] En helhetsbild över hur den färdiga appen ska se ut, från ett designperspektiv.
+- [ ] Användaren ska kunna skapa ett nytt konto.
+- [ ] Användaren ska kunna lägga upp text och bild i ett nyhetsflöde.
+- [ ] Få CardView och RecyclerView att fungera med varandra. 
 
 ***
 
 
 ### Vecka 16 :
+
+
+***
+
+
+### Vecka 17 :
