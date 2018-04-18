@@ -56,19 +56,21 @@ Jag känner mig mera hemma i språket nu och kommer att påbörja min riktiga ap
 
 ### Vecka 14 -15 : En första prototyp
 
-- [ ] Komma upp med en första prototyp redo för testning av vänner och bekanta.
-- [ ] En helhetsbild över hur den färdiga appen ska se ut, från ett designperspektiv.
-- [ ] Användaren ska kunna skapa ett nytt konto.
-- [ ] Användaren ska kunna lägga upp text och bild i ett nyhetsflöde.
-- [ ] Få CardView och RecyclerView att fungera med varandra. 
+- [x] En helhetsbild över hur den färdiga appen ska se ut, från ett designperspektiv.
+- [x] Få CardView och RecyclerView att fungera med varandra. 
+
+Kommentar:
+Det tog betydligt längre tid än planerat att få till klassen Adapter i samklang med väsentliga layouts och andra klasser. Det är nu exakt en vecka kvar och nu är det bara och ge allt. Har en ganska klar bild över hur jag behöver arbeta för att få det här klart. 
 
 ***
-
 
 ### Vecka 16 :
 
+- [ ] Komma upp med en färdig prototyp redo för testning av vänner och bekanta.
+- [ ] Användaren ska kunna skapa ett nytt konto.
+- [ ] Användaren ska kunna lägga upp text och bild i ett nyhetsflöde.
+
 
 ***
-
 
 ### Vecka 17 :
