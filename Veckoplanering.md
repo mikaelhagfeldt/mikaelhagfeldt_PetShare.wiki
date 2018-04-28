@@ -4,9 +4,9 @@
 - [x] Kom underfund med vilka klasser som potentiellt kan bli nödvändiga.
 - [x] Kom underfund med hur en rimlig kategorisering av klasserna kan se ut (mapp-system).
 - [x] Kom upp med en rimlig start-design. Enkel och smidig (undvik scope creep till varje pris).
-- [ ] Komma upp med en första prototyp redo för testning. 
-- [ ] Se till att designen följer Android Development Guidelines.
-- [ ] Se till att applikationen faktiskt blir det som från början var tänkt. 
+- [x] Komma upp med en första prototyp redo för testning. 
+- [x] Se till att designen följer Android Development Guidelines.
+- [x] Se till att applikationen faktiskt blir det som från början var tänkt. 
 
 
 ***
@@ -54,7 +54,7 @@ Jag känner mig mera hemma i språket nu och kommer att påbörja min riktiga ap
 ***
 
 
-### Vecka 14 -15 : En första prototyp
+### Vecka 14 -15 : En första prototyp (*success*)
 
 - [x] En helhetsbild över hur den färdiga appen ska se ut, från ett designperspektiv.
 - [x] Få CardView och RecyclerView att fungera med varandra. 
@@ -64,13 +64,15 @@ Det tog betydligt längre tid än planerat att få till klassen Adapter i samkla
 
 ***
 
-### Vecka 16 :
+### Vecka 16 : En färdig app redo för testning (*success*)
 
-- [ ] Komma upp med en färdig prototyp redo för testning av vänner och bekanta.
-- [ ] Användaren ska kunna skapa ett nytt konto.
-- [ ] Användaren ska kunna lägga upp text och bild i ett nyhetsflöde.
+- [x] Komma upp med en färdig prototyp redo för testning av vänner och bekanta.
+- [x] Användaren ska kunna skapa ett nytt konto.
+- [x] Användaren ska kunna lägga upp text och bild i ett nyhetsflöde.
 
 
 ***
 
-### Vecka 17 :
+### Vecka 17 : Slutpresentation (*success*)
+
+- [x] Sista redovisning för applikationen.
